@@ -17,7 +17,7 @@ class DioClient {
     _dio = Dio(
       BaseOptions(
         // Hardcodeada porque es una API pública
-        baseUrl: 'https://pokeapi.co/api/v2',
+        baseUrl: 'https://pokeapi.co/api/v2/',
         connectTimeout: _connectTimeout,
         receiveTimeout: _receiveTimeout,
         headers: {
