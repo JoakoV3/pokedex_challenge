@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pokédex",
+  "@appTitle": {},
+  "helloWorld": "Hello, World!",
+  "@helloWorld": {}
+}
