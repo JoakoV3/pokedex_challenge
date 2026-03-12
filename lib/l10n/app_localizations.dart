@@ -104,11 +104,41 @@ abstract class AppLocalizations {
   /// **'Pokédex'**
   String get appTitle;
 
-  /// No description provided for @helloWorld.
+  /// No description provided for @onboardingSlide1Title.
   ///
   /// In en, this message translates to:
-  /// **'Hello, World!'**
-  String get helloWorld;
+  /// **'All Pokémon in one place'**
+  String get onboardingSlide1Title;
+
+  /// No description provided for @onboardingSlide1Description.
+  ///
+  /// In en, this message translates to:
+  /// **'Access a wide list of Pokémon from all generations created by Nintendo'**
+  String get onboardingSlide1Description;
+
+  /// No description provided for @onboardingSlide2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your Pokédex updated'**
+  String get onboardingSlide2Title;
+
+  /// No description provided for @onboardingSlide2Description.
+  ///
+  /// In en, this message translates to:
+  /// **'Register and save your profile, favorite Pokémon, settings and more in the app'**
+  String get onboardingSlide2Description;
+
+  /// No description provided for @onboardingContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get onboardingContinue;
+
+  /// No description provided for @onboardingAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s start'**
+  String get onboardingAccept;
 }
 
 class _AppLocalizationsDelegate

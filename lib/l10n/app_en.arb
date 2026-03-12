@@ -2,6 +2,16 @@
   "@@locale": "en",
   "appTitle": "Pokédex",
   "@appTitle": {},
-  "helloWorld": "Hello, World!",
-  "@helloWorld": {}
+  "onboardingSlide1Title": "All Pokémon in one place",
+  "@onboardingSlide1Title": {},
+  "onboardingSlide1Description": "Access a wide list of Pokémon from all generations created by Nintendo",
+  "@onboardingSlide1Description": {},
+  "onboardingSlide2Title": "Keep your Pokédex updated",
+  "@onboardingSlide2Title": {},
+  "onboardingSlide2Description": "Register and save your profile, favorite Pokémon, settings and more in the app",
+  "@onboardingSlide2Description": {},
+  "onboardingContinue": "Continue",
+  "@onboardingContinue": {},
+  "onboardingAccept": "Let's start",
+  "@onboardingAccept": {}
 }

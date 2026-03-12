@@ -1,0 +1,31 @@
+---
+description: Usar siempre l10n para textos visibles en la UI
+globs: lib/**/*.dart
+alwaysApply: true
+---
+
+# Localización (l10n)
+
+Todos los textos visibles al usuario **deben** usar AppLocalizations, nunca strings hardcodeados.
+
+## Cómo usar
+
+1. **Agregar claves** en `lib/l10n/app_en.arb` (template) y `lib/l10n/app_es.arb`
+2. **Regenerar**: `flutter gen-l10n` (o `flutter pub get` si está configurado)
+3. **En widgets**: `final l10n = AppLocalizations.of(context);` y usar `l10n.claveEjemplo`
+
+## Ejemplo
+
+```dart
+// ❌ BAD
+Text('Continuar')
+
+// ✅ GOOD
+final l10n = AppLocalizations.of(context);
+Text(l10n.onboardingContinue)
+```
+
+## Archivos ARB
+
+- `app_en.arb` - inglés (obligatorio, es el template)
+- `app_es.arb` - español

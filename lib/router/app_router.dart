@@ -4,9 +4,9 @@ import 'package:pokedex_app/router/routes.dart';
 
 /// Configuración principal del router de la aplicación
 final GoRouter appRouter = GoRouter(
-  initialLocation: AppRoutes.home,
+  initialLocation: AppRoutes.onboarding,
   routes: AppRoutes.routes,
   errorBuilder: (context, state) {
-    return const Placeholder(); //TODO: Error page
+    return const Placeholder(); // TODO: Error page
   },
 );

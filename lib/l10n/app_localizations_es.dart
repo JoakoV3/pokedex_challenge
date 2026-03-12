@@ -12,5 +12,22 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appTitle => 'Pokédex';
 
   @override
-  String get helloWorld => '¡Hola, Mundo!';
+  String get onboardingSlide1Title => 'Todos los Pokémon en un solo lugar';
+
+  @override
+  String get onboardingSlide1Description =>
+      'Accede a una amplia lista de Pokémon de todas las generaciones creadas por Nintendo';
+
+  @override
+  String get onboardingSlide2Title => 'Mantén tu Pokédex actualizada';
+
+  @override
+  String get onboardingSlide2Description =>
+      'Regístrate y guarda tu perfil, Pokémon favoritos, configuraciones y mucho más en la aplicación';
+
+  @override
+  String get onboardingContinue => 'Continuar';
+
+  @override
+  String get onboardingAccept => 'Empecemos';
 }

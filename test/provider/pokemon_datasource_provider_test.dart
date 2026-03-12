@@ -1,3 +1,4 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:pokedex_app/core/network/dio_client.dart';
@@ -5,7 +6,6 @@ import 'package:pokedex_app/data/datasources/pokemon_remote_datasource.dart';
 import 'package:pokedex_app/data/datasources/pokemon_remote_datasource_impl.dart';
 import 'package:pokedex_app/provider/dio_provider.dart';
 import 'package:pokedex_app/provider/pokemon_datasource_provider.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class MockDioClient extends Mock implements DioClient {}
 

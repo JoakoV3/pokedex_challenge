@@ -35,7 +35,7 @@ class HomePage extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(title: Text(l10n.appTitle)),
-      body: Center(child: Text(l10n.helloWorld)),
+      body: Center(child: Text(l10n.appTitle)),
     );
   }
 }

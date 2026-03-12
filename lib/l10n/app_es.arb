@@ -1,5 +1,10 @@
 {
   "@@locale": "es",
   "appTitle": "Pokédex",
-  "helloWorld": "¡Hola, Mundo!"
+  "onboardingSlide1Title": "Todos los Pokémon en un solo lugar",
+  "onboardingSlide1Description": "Accede a una amplia lista de Pokémon de todas las generaciones creadas por Nintendo",
+  "onboardingSlide2Title": "Mantén tu Pokédex actualizada",
+  "onboardingSlide2Description": "Regístrate y guarda tu perfil, Pokémon favoritos, configuraciones y mucho más en la aplicación",
+  "onboardingContinue": "Continuar",
+  "onboardingAccept": "Empecemos"
 }
