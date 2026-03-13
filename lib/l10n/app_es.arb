@@ -30,5 +30,28 @@
   "homeTabPokedex": "Pokedex",
   "homeTabRegions": "Regiones",
   "homeTabFavorites": "Favoritos",
-  "homeTabProfile": "Perfil"
+  "homeTabProfile": "Perfil",
+  "pokemonDetailNumber": "N°{number}",
+  "@pokemonDetailNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "pokemonDetailWeightLabel": "Peso",
+  "pokemonDetailHeightLabel": "Altura",
+  "pokemonDetailBaseExperienceLabel": "Experiencia base",
+  "pokemonDetailAbilitiesLabel": "Habilidades",
+  "pokemonDetailNoData": "Sin datos",
+  "pokemonDetailWeightValue": "{value} kg",
+  "@pokemonDetailWeightValue": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "pokemonDetailHeightValue": "{value} m",
+  "@pokemonDetailHeightValue": {
+    "placeholders": {
+      "value": {}
+    }
+  }
 }

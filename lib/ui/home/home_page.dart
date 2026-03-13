@@ -1,6 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:pokedex_app/core/widgets/app_bottom_nav.dart';
+import 'package:pokedex_app/router/routes.dart';
 import 'package:pokedex_app/ui/home/providers/pokemon_list_provider.dart';
 import 'package:pokedex_app/ui/home/widgets/pokemon_card.dart';
 import 'package:pokedex_app/ui/home/widgets/pokemon_search_bar.dart';
@@ -28,6 +32,16 @@ class HomePage extends ConsumerWidget {
                     return PokemonCard(
                       pokemon: pokemonList[index],
                       onFavoriteTap: () {},
+                      onTap: () {
+                        unawaited(
+                          context.push(
+                            AppRoutes.pokemonDetailPath(
+                              id: pokemonList[index].id,
+                            ),
+                            extra: pokemonList[index],
+                          ),
+                        );
+                      },
                     );
                   },
                 ),

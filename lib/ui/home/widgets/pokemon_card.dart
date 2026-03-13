@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:pokedex_app/core/theme/app_colors.dart';
+import 'package:pokedex_app/core/utils/formatters.dart';
 import 'package:pokedex_app/domain/models/pokemon.dart';
 import 'package:pokedex_app/ui/home/widgets/pokemon_card_favorite_button.dart';
 import 'package:pokedex_app/ui/home/widgets/pokemon_card_image.dart';
@@ -12,11 +13,13 @@ class PokemonCard extends StatelessWidget {
     super.key,
     this.isFavorite = false,
     this.onFavoriteTap,
+    this.onTap,
   });
 
   final Pokemon pokemon;
   final bool isFavorite;
   final VoidCallback? onFavoriteTap;
+  final VoidCallback? onTap;
 
   Color _getCardColor() {
     final primaryType = pokemon.types.isNotEmpty
@@ -27,55 +30,61 @@ class PokemonCard extends StatelessWidget {
     return typeColor.withValues(alpha: 0.50);
   }
 
-  String _capitalize(String text) =>
-      text.isNotEmpty ? '${text[0].toUpperCase()}${text.substring(1)}' : text;
-
   @override
   Widget build(BuildContext context) {
     final cardColor = _getCardColor();
 
-    return Container(
-      height: 125,
-      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-      decoration: BoxDecoration(
-        color: cardColor,
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
         borderRadius: BorderRadius.circular(16),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.08),
-            blurRadius: 8,
-            offset: const Offset(0, 4),
+        onTap: onTap,
+        child: Container(
+          height: 125,
+          margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+          decoration: BoxDecoration(
+            color: cardColor,
+            borderRadius: BorderRadius.circular(16),
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withValues(alpha: 0.08),
+                blurRadius: 8,
+                offset: const Offset(0, 4),
+              ),
+            ],
           ),
-        ],
-      ),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(16),
-        child: Stack(
-          children: [
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(16),
+            child: Stack(
               children: [
-                Expanded(
-                  child: _PokemonCardInfo(
-                    pokemon: pokemon,
-                    capitalize: _capitalize,
-                  ),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(
+                      child: _PokemonCardInfo(
+                        pokemon: pokemon,
+                        capitalize: capitalize,
+                      ),
+                    ),
+                    PokemonCardImage(
+                      pokemonId: pokemon.id,
+                      primaryType: pokemon.types.isNotEmpty
+                          ? pokemon.types.first
+                          : 'normal',
+                    ),
+                  ],
                 ),
-                PokemonCardImage(
-                  pokemonId: pokemon.id,
-                  primaryType: pokemon.types.first,
+                Positioned(
+                  top: 12,
+                  right: 12,
+                  child: PokemonCardFavoriteButton(
+                    isFavorite: isFavorite,
+                    onTap: onFavoriteTap,
+                  ),
                 ),
               ],
             ),
-            Positioned(
-              top: 12,
-              right: 12,
-              child: PokemonCardFavoriteButton(
-                isFavorite: isFavorite,
-                onTap: onFavoriteTap,
-              ),
-            ),
-          ],
+          ),
         ),
       ),
     );
@@ -100,9 +109,9 @@ class _PokemonCardInfo extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            'N°${pokemon.id.toString().padLeft(3, '0')}',
-            style: TextStyle(
-              color: Colors.grey.shade600,
+            'N°${formatPokemonNumber(pokemon.id)}',
+            style: const TextStyle(
+              color: AppColors.textColor,
               fontSize: 12,
               fontWeight: FontWeight.w600,
             ),
@@ -111,9 +120,9 @@ class _PokemonCardInfo extends StatelessWidget {
           Text(
             capitalize(pokemon.name),
             style: const TextStyle(
-              color: Colors.black87,
-              fontSize: 20,
-              fontWeight: FontWeight.bold,
+              color: AppColors.textPrimary,
+              fontSize: 21,
+              fontWeight: FontWeight.w600,
             ),
           ),
           const SizedBox(height: 8),

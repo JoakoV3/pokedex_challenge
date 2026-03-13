@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:pokedex_app/core/theme/app_colors.dart';
+import 'package:pokedex_app/core/widgets/pokemon_type_icon.dart';
 
-String _pokemonImageUrl(int id) =>
-    'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/$id.png';
+String pokemonImageUrl(int id) =>
+    'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/$id.png';
 
 /// Área de imagen del Pokémon con forma decorativa de fondo según el tipo.
 class PokemonCardImage extends StatelessWidget {
@@ -28,45 +28,38 @@ class PokemonCardImage extends StatelessWidget {
         alignment: Alignment.center,
         children: [
           Positioned(
-            child: ShaderMask(
-              blendMode: BlendMode.dstIn,
-              shaderCallback: (bounds) => LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [
-                  Colors.white,
-                  Colors.white.withValues(alpha: 0),
-                ],
-              ).createShader(bounds),
-              child: SvgPicture.asset(
-                'assets/type_icons/$primaryType.svg',
-                width: 94,
-              ),
+            child: PokemonTypeIcon(
+              width: 94,
+              height: 94,
+              primaryType: primaryType,
             ),
           ),
-          Image.network(
-            _pokemonImageUrl(pokemonId),
-            width: 90,
-            height: 90,
-            fit: BoxFit.contain,
-            errorBuilder: (_, _, _) => Icon(
-              Icons.pets,
-              size: 48,
-              color: Colors.grey.shade400,
-            ),
-            loadingBuilder: (context, child, loadingProgress) {
-              if (loadingProgress == null) return child;
-              return Center(
-                child: SizedBox(
-                  width: 24,
-                  height: 24,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 2,
-                    color: typeColor,
+          Hero(
+            tag: 'pokemon-image-$pokemonId',
+            child: Image.network(
+              pokemonImageUrl(pokemonId),
+              width: 70,
+              height: 70,
+              fit: BoxFit.contain,
+              errorBuilder: (_, _, _) => Icon(
+                Icons.pets,
+                size: 48,
+                color: Colors.grey.shade400,
+              ),
+              loadingBuilder: (context, child, loadingProgress) {
+                if (loadingProgress == null) return child;
+                return Center(
+                  child: SizedBox(
+                    width: 24,
+                    height: 24,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: typeColor,
+                    ),
                   ),
-                ),
-              );
-            },
+                );
+              },
+            ),
           ),
         ],
       ),

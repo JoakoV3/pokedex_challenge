@@ -41,7 +41,7 @@ final class MainSelectedTabProvider
   }
 }
 
-String _$mainSelectedTabHash() => r'dca728d7c36776793ef53616bbf2585d6e330cb3';
+String _$mainSelectedTabHash() => r'aacf727fbde0dc3d239d27b91a5b692d8152a1bf';
 
 abstract class _$MainSelectedTab extends $Notifier<int> {
   int build();

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:pokedex_app/core/theme/app_colors.dart';
-import 'package:pokedex_app/l10n/app_localizations.dart';
+import 'package:pokedex_app/core/utils/formatters.dart';
 
 /// Badge que muestra el tipo del Pokémon con ícono en círculo blanco.
 class PokemonTypeBadge extends StatelessWidget {
@@ -16,51 +16,8 @@ class PokemonTypeBadge extends StatelessWidget {
     return AppColors.typeColors[type] ?? AppColors.typeColors['normal']!;
   }
 
-  String _getTypeName(AppLocalizations l10n) {
-    switch (type) {
-      case 'grass':
-        return l10n.typeGrass;
-      case 'fire':
-        return l10n.typeFire;
-      case 'water':
-        return l10n.typeWater;
-      case 'poison':
-        return l10n.typePoison;
-      case 'electric':
-        return l10n.typeElectric;
-      case 'flying':
-        return l10n.typeFlying;
-      case 'bug':
-        return l10n.typeBug;
-      case 'psychic':
-        return l10n.typePsychic;
-      case 'fighting':
-        return l10n.typeFighting;
-      case 'rock':
-        return l10n.typeRock;
-      case 'ground':
-        return l10n.typeGround;
-      case 'ice':
-        return l10n.typeIce;
-      case 'dragon':
-        return l10n.typeDragon;
-      case 'fairy':
-        return l10n.typeFairy;
-      case 'dark':
-        return l10n.typeDark;
-      case 'steel':
-        return l10n.typeSteel;
-      case 'ghost':
-        return l10n.typeGhost;
-      case 'normal':
-      default:
-        return l10n.typeNormal;
-    }
-  }
-
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
     final typeColor = _getTypeColor();
 
     return Container(
@@ -78,7 +35,7 @@ class PokemonTypeBadge extends StatelessWidget {
           ),
           const SizedBox(width: 6),
           Text(
-            _getTypeName(l10n),
+            capitalize(type),
             style: const TextStyle(
               color: Colors.white,
               fontSize: 12,

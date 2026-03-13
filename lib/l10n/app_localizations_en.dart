@@ -102,4 +102,34 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeTabProfile => 'Profile';
+
+  @override
+  String pokemonDetailNumber(Object number) {
+    return 'N°$number';
+  }
+
+  @override
+  String get pokemonDetailWeightLabel => 'Weight';
+
+  @override
+  String get pokemonDetailHeightLabel => 'Height';
+
+  @override
+  String get pokemonDetailBaseExperienceLabel => 'Base experience';
+
+  @override
+  String get pokemonDetailAbilitiesLabel => 'Abilities';
+
+  @override
+  String get pokemonDetailNoData => 'No data';
+
+  @override
+  String pokemonDetailWeightValue(Object value) {
+    return '$value kg';
+  }
+
+  @override
+  String pokemonDetailHeightValue(Object value) {
+    return '$value m';
+  }
 }

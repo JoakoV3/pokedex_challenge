@@ -12,6 +12,9 @@ class AppColors {
   static const Color pokemonBlueDark = Color(0xFF0D47A1);
   static const Color pokemonBlueLight = Color(0xFFE3F2FD);
 
+  static const Color textPrimary = Color(0xFF121212);
+  static const Color textColor = Color(0xFF424242);
+
   // Gradientes
   static LinearGradient redGradient = const LinearGradient(
     begin: Alignment.topCenter,

@@ -283,6 +283,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Profile'**
   String get homeTabProfile;
+
+  /// No description provided for @pokemonDetailNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'N°{number}'**
+  String pokemonDetailNumber(Object number);
+
+  /// No description provided for @pokemonDetailWeightLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get pokemonDetailWeightLabel;
+
+  /// No description provided for @pokemonDetailHeightLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Height'**
+  String get pokemonDetailHeightLabel;
+
+  /// No description provided for @pokemonDetailBaseExperienceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Base experience'**
+  String get pokemonDetailBaseExperienceLabel;
+
+  /// No description provided for @pokemonDetailAbilitiesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Abilities'**
+  String get pokemonDetailAbilitiesLabel;
+
+  /// No description provided for @pokemonDetailNoData.
+  ///
+  /// In en, this message translates to:
+  /// **'No data'**
+  String get pokemonDetailNoData;
+
+  /// No description provided for @pokemonDetailWeightValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} kg'**
+  String pokemonDetailWeightValue(Object value);
+
+  /// No description provided for @pokemonDetailHeightValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} m'**
+  String pokemonDetailHeightValue(Object value);
 }
 
 class _AppLocalizationsDelegate

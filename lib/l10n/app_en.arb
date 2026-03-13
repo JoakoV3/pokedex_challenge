@@ -43,5 +43,33 @@
   "homeTabFavorites": "Favorites",
   "@homeTabFavorites": {},
   "homeTabProfile": "Profile",
-  "@homeTabProfile": {}
+  "@homeTabProfile": {},
+  "pokemonDetailNumber": "N°{number}",
+  "@pokemonDetailNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "pokemonDetailWeightLabel": "Weight",
+  "@pokemonDetailWeightLabel": {},
+  "pokemonDetailHeightLabel": "Height",
+  "@pokemonDetailHeightLabel": {},
+  "pokemonDetailBaseExperienceLabel": "Base experience",
+  "@pokemonDetailBaseExperienceLabel": {},
+  "pokemonDetailAbilitiesLabel": "Abilities",
+  "@pokemonDetailAbilitiesLabel": {},
+  "pokemonDetailNoData": "No data",
+  "@pokemonDetailNoData": {},
+  "pokemonDetailWeightValue": "{value} kg",
+  "@pokemonDetailWeightValue": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "pokemonDetailHeightValue": "{value} m",
+  "@pokemonDetailHeightValue": {
+    "placeholders": {
+      "value": {}
+    }
+  }
 }

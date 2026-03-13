@@ -1,6 +1,8 @@
 import 'package:go_router/go_router.dart';
+import 'package:pokedex_app/domain/models/pokemon.dart';
 import 'package:pokedex_app/ui/home/home_page.dart';
 import 'package:pokedex_app/ui/onboarding/onboarding_page.dart';
+import 'package:pokedex_app/ui/pokemon_detail/pokemon_detail_page.dart';
 
 /// Clase que contiene todas las rutas de la aplicación
 ///
@@ -24,13 +26,16 @@ class AppRoutes {
       name: 'onboarding',
       builder: (context, _) => const OnboardingPage(),
     ),
-    // GoRoute(
-    //   path: pokemonDetail,
-    //   name: 'pokemonDetail',
-    //   builder: (context, state) {
-    //     final id = int.parse(state.pathParameters['id'] ?? '0');
-    //     return const Placeholder();
-    //   },
-    // ),
+    GoRoute(
+      path: pokemonDetail,
+      name: 'pokemonDetail',
+      builder: (context, state) {
+        final extra = state.extra;
+        if (extra is Pokemon) {
+          return PokemonDetailPage(pokemon: extra);
+        }
+        return const HomePage();
+      },
+    ),
   ];
 }
