@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
 import 'package:pokedex_app/core/theme/app_colors.dart';
 
 String _pokemonImageUrl(int id) =>
-    'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/$id.png';
+    'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/$id.png';
 
 /// Área de imagen del Pokémon con forma decorativa de fondo según el tipo.
 class PokemonCardImage extends StatelessWidget {
@@ -15,47 +16,38 @@ class PokemonCardImage extends StatelessWidget {
   final int pokemonId;
   final String primaryType;
 
-  IconData _getTypeShapeIcon() {
-    switch (primaryType) {
-      case 'grass':
-        return Icons.eco;
-      case 'fire':
-        return Icons.local_fire_department;
-      case 'water':
-        return Icons.water_drop;
-      case 'electric':
-        return Icons.bolt;
-      case 'psychic':
-        return Icons.psychology;
-      default:
-        return Icons.circle;
-    }
-  }
-
   @override
   Widget build(BuildContext context) {
     final typeColor =
         AppColors.typeColors[primaryType] ?? AppColors.typeColors['normal']!;
 
-    return SizedBox(
+    return Container(
       width: 110,
-      height: 110,
+      color: typeColor,
       child: Stack(
         alignment: Alignment.center,
         children: [
           Positioned(
-            right: -10,
-            top: -10,
-            child: Icon(
-              _getTypeShapeIcon(),
-              size: 100,
-              color: typeColor.withValues(alpha: 0.25),
+            child: ShaderMask(
+              blendMode: BlendMode.dstIn,
+              shaderCallback: (bounds) => LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [
+                  Colors.white,
+                  Colors.white.withValues(alpha: 0),
+                ],
+              ).createShader(bounds),
+              child: SvgPicture.asset(
+                'assets/type_icons/$primaryType.svg',
+                width: 94,
+              ),
             ),
           ),
           Image.network(
             _pokemonImageUrl(pokemonId),
-            width: 96,
-            height: 96,
+            width: 90,
+            height: 90,
             fit: BoxFit.contain,
             errorBuilder: (_, _, _) => Icon(
               Icons.pets,

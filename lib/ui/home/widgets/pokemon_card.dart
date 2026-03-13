@@ -19,11 +19,12 @@ class PokemonCard extends StatelessWidget {
   final VoidCallback? onFavoriteTap;
 
   Color _getCardColor() {
-    final primaryType =
-        pokemon.types.isNotEmpty ? pokemon.types.first : 'normal';
+    final primaryType = pokemon.types.isNotEmpty
+        ? pokemon.types.first
+        : 'normal';
     final typeColor =
         AppColors.typeColors[primaryType] ?? AppColors.typeColors['normal']!;
-    return Color.lerp(typeColor, Colors.white, 0.55)!;
+    return typeColor.withValues(alpha: 0.50);
   }
 
   String _capitalize(String text) =>
@@ -34,6 +35,7 @@ class PokemonCard extends StatelessWidget {
     final cardColor = _getCardColor();
 
     return Container(
+      height: 125,
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
       decoration: BoxDecoration(
         color: cardColor,
@@ -50,24 +52,20 @@ class PokemonCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         child: Stack(
           children: [
-            Padding(
-              padding: const EdgeInsets.all(16),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: _PokemonCardInfo(
-                      pokemon: pokemon,
-                      capitalize: _capitalize,
-                    ),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: _PokemonCardInfo(
+                    pokemon: pokemon,
+                    capitalize: _capitalize,
                   ),
-                  PokemonCardImage(
-                    pokemonId: pokemon.id,
-                    primaryType: pokemon.types.isNotEmpty
-                        ? pokemon.types.first
-                        : 'normal',
-                  ),
-                ],
-              ),
+                ),
+                PokemonCardImage(
+                  pokemonId: pokemon.id,
+                  primaryType: pokemon.types.first,
+                ),
+              ],
             ),
             Positioned(
               top: 12,
@@ -95,36 +93,39 @@ class _PokemonCardInfo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Text(
-          'N°${pokemon.id.toString().padLeft(3, '0')}',
-          style: TextStyle(
-            color: Colors.grey.shade600,
-            fontSize: 12,
-            fontWeight: FontWeight.w600,
+    return Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            'N°${pokemon.id.toString().padLeft(3, '0')}',
+            style: TextStyle(
+              color: Colors.grey.shade600,
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+            ),
           ),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          capitalize(pokemon.name),
-          style: const TextStyle(
-            color: Colors.black87,
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
+          const SizedBox(height: 4),
+          Text(
+            capitalize(pokemon.name),
+            style: const TextStyle(
+              color: Colors.black87,
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+            ),
           ),
-        ),
-        const SizedBox(height: 8),
-        Wrap(
-          spacing: 6,
-          runSpacing: 6,
-          children: pokemon.types
-              .map((type) => PokemonTypeBadge(type: type))
-              .toList(),
-        ),
-      ],
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: pokemon.types
+                .map((type) => PokemonTypeBadge(type: type))
+                .toList(),
+          ),
+        ],
+      ),
     );
   }
 }
