@@ -30,4 +30,19 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboardingAccept => 'Empecemos';
+
+  @override
+  String get homeSearchPlaceholder => 'Procurar Pókemon...';
+
+  @override
+  String get homeTabPokedex => 'Pokedex';
+
+  @override
+  String get homeTabRegions => 'Regiones';
+
+  @override
+  String get homeTabFavorites => 'Favoritos';
+
+  @override
+  String get homeTabProfile => 'Perfil';
 }

@@ -139,6 +139,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Let\'s start'**
   String get onboardingAccept;
+
+  /// No description provided for @homeSearchPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Search Pokémon...'**
+  String get homeSearchPlaceholder;
+
+  /// No description provided for @homeTabPokedex.
+  ///
+  /// In en, this message translates to:
+  /// **'Pokedex'**
+  String get homeTabPokedex;
+
+  /// No description provided for @homeTabRegions.
+  ///
+  /// In en, this message translates to:
+  /// **'Regions'**
+  String get homeTabRegions;
+
+  /// No description provided for @homeTabFavorites.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorites'**
+  String get homeTabFavorites;
+
+  /// No description provided for @homeTabProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get homeTabProfile;
 }
 
 class _AppLocalizationsDelegate

@@ -17,15 +17,12 @@ class OnboardingSlide extends StatelessWidget {
     final theme = Theme.of(context);
 
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 24),
+      padding: const EdgeInsets.fromLTRB(19, 100, 19, 0),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
-        spacing: 16,
         children: [
-          Expanded(
-            flex: 3,
-            child: _SlideImage(imagePath: imagePath),
-          ),
+          _SlideImage(imagePath: imagePath),
+          const SizedBox(height: 32),
           Text(
             title,
             style: theme.textTheme.headlineMedium?.copyWith(
@@ -33,6 +30,7 @@ class OnboardingSlide extends StatelessWidget {
             ),
             textAlign: TextAlign.center,
           ),
+          const SizedBox(height: 16),
           Text(
             description,
             style: theme.textTheme.bodyLarge?.copyWith(

@@ -7,8 +7,8 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: ColorScheme.fromSeed(
-        seedColor: AppColors.pokemonRed,
-        primary: AppColors.pokemonRed,
+        seedColor: AppColors.primaryColor,
+        primary: AppColors.primaryColor,
         secondary: AppColors.pokemonBlue,
       ),
 

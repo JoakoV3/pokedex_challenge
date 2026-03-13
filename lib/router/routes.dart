@@ -1,5 +1,5 @@
 import 'package:go_router/go_router.dart';
-import 'package:pokedex_app/main.dart';
+import 'package:pokedex_app/ui/home/home_page.dart';
 import 'package:pokedex_app/ui/onboarding/onboarding_page.dart';
 
 /// Clase que contiene todas las rutas de la aplicación

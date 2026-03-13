@@ -13,5 +13,15 @@
   "onboardingContinue": "Continue",
   "@onboardingContinue": {},
   "onboardingAccept": "Let's start",
-  "@onboardingAccept": {}
+  "@onboardingAccept": {},
+  "homeSearchPlaceholder": "Search Pokémon...",
+  "@homeSearchPlaceholder": {},
+  "homeTabPokedex": "Pokedex",
+  "@homeTabPokedex": {},
+  "homeTabRegions": "Regions",
+  "@homeTabRegions": {},
+  "homeTabFavorites": "Favorites",
+  "@homeTabFavorites": {},
+  "homeTabProfile": "Profile",
+  "@homeTabProfile": {}
 }

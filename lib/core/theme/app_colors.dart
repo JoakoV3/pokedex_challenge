@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 /// Colores de la aplicación Pokédex
 class AppColors {
   // Colores principales - Rojo Pokemon
+  static const Color primaryColor = Color(0xFF1E88E5);
   static const Color pokemonRed = Color(0xFFE53935);
   static const Color pokemonRedDark = Color(0xFFB71C1C);
 

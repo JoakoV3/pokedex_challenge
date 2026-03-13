@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:pokedex_app/l10n/app_localizations.dart';
 import 'package:pokedex_app/router/routes.dart';
 import 'package:pokedex_app/ui/onboarding/widgets/widgets.dart';
+import 'package:pokedex_app/ui/widgets/widgets.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 /// Rutas de las imágenes de onboarding (agregar en pubspec.yaml: assets/onboarding/)
@@ -60,20 +61,6 @@ class _OnboardingPageState extends State<OnboardingPage> {
     ];
 
     return Scaffold(
-      floatingActionButton: Padding(
-        padding: const EdgeInsets.all(24),
-        child: SizedBox(
-          width: double.infinity,
-          child: FilledButton(
-            onPressed: _onContinue,
-            child: Text(
-              _currentPage < 1
-                  ? l10n.onboardingContinue
-                  : l10n.onboardingAccept,
-            ),
-          ),
-        ),
-      ),
       body: SafeArea(
         child: Column(
           children: [
@@ -104,6 +91,12 @@ class _OnboardingPageState extends State<OnboardingPage> {
                   dotColor: theme.colorScheme.surfaceContainerHighest,
                 ),
               ),
+            ),
+            AppButton(
+              text: _currentPage < 1
+                  ? l10n.onboardingContinue
+                  : l10n.onboardingAccept,
+              onPressed: _onContinue,
             ),
           ],
         ),
