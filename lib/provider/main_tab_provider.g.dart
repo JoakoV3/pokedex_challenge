@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
-part of 'home_providers.dart';
+part of 'main_tab_provider.dart';
 
 // **************************************************************************
 // RiverpodGenerator
@@ -9,28 +9,28 @@ part of 'home_providers.dart';
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
 
-@ProviderFor(HomeSelectedTab)
-final homeSelectedTabProvider = HomeSelectedTabProvider._();
+@ProviderFor(MainSelectedTab)
+final mainSelectedTabProvider = MainSelectedTabProvider._();
 
-final class HomeSelectedTabProvider
-    extends $NotifierProvider<HomeSelectedTab, int> {
-  HomeSelectedTabProvider._()
+final class MainSelectedTabProvider
+    extends $NotifierProvider<MainSelectedTab, int> {
+  MainSelectedTabProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
-        name: r'homeSelectedTabProvider',
+        name: r'mainSelectedTabProvider',
         isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
 
   @override
-  String debugGetCreateSourceHash() => _$homeSelectedTabHash();
+  String debugGetCreateSourceHash() => _$mainSelectedTabHash();
 
   @$internal
   @override
-  HomeSelectedTab create() => HomeSelectedTab();
+  MainSelectedTab create() => MainSelectedTab();
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(int value) {
@@ -41,9 +41,9 @@ final class HomeSelectedTabProvider
   }
 }
 
-String _$homeSelectedTabHash() => r'945904fc508da61a5b580fc02fc279e930beddb0';
+String _$mainSelectedTabHash() => r'dca728d7c36776793ef53616bbf2585d6e330cb3';
 
-abstract class _$HomeSelectedTab extends $Notifier<int> {
+abstract class _$MainSelectedTab extends $Notifier<int> {
   int build();
   @$mustCallSuper
   @override

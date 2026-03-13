@@ -9,8 +9,8 @@ part of 'pokemon.dart';
 _Pokemon _$PokemonFromJson(Map<String, dynamic> json) => _Pokemon(
   id: (json['id'] as num).toInt(),
   name: json['name'] as String,
-  abilities: _extractAbilities(json['abilities'] as List<Map<String, dynamic>>),
-  types: _extractTypes(json['types'] as List<Map<String, dynamic>>),
+  abilities: _extractAbilities(json['abilities']),
+  types: _extractTypes(json['types']),
   height: (json['height'] as num?)?.toInt(),
   weight: (json['weight'] as num?)?.toInt(),
   baseExperience: (json['base_experience'] as num?)?.toInt(),
