@@ -152,4 +152,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String pokemonDetailHeightValue(Object value) {
     return '$value m';
   }
+
+  @override
+  String get favoritesTitle => 'Favoritos';
+
+  @override
+  String get favoritesEmptyTitle => 'Aún no tienes favoritos';
+
+  @override
+  String get favoritesEmptySubtitle => 'Agrega Pokémon desde la lista';
+
+  @override
+  String get comingSoonTitle => 'Pronto estará disponible';
 }

@@ -59,5 +59,9 @@
     "placeholders": {
       "value": {}
     }
-  }
+  },
+  "favoritesTitle": "Favoritos",
+  "favoritesEmptyTitle": "Aún no tienes favoritos",
+  "favoritesEmptySubtitle": "Agrega Pokémon desde la lista",
+  "comingSoonTitle": "Pronto estará disponible"
 }

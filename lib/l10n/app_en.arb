@@ -87,5 +87,13 @@
     "placeholders": {
       "value": {}
     }
-  }
+  },
+  "favoritesTitle": "Favorites",
+  "@favoritesTitle": {},
+  "favoritesEmptyTitle": "No favorites yet",
+  "@favoritesEmptyTitle": {},
+  "favoritesEmptySubtitle": "Add Pokémon from the list",
+  "@favoritesEmptySubtitle": {},
+  "comingSoonTitle": "Coming soon",
+  "@comingSoonTitle": {}
 }

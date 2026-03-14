@@ -97,7 +97,7 @@ final class SelectedTypesProvider
   }
 }
 
-String _$selectedTypesHash() => r'5b73587be4a1ce000d2e781f05bac9b924f7aa6a';
+String _$selectedTypesHash() => r'5a72b929b48a09e3342a1508255ba7887379d5e8';
 
 abstract class _$SelectedTypes extends $Notifier<List<String>> {
   List<String> build();
@@ -146,7 +146,7 @@ final class PokemonListNotifierProvider
 }
 
 String _$pokemonListNotifierHash() =>
-    r'6c5fd43b1186d84ec01df155620c5bb36e539437';
+    r'3e90226219fba73251142a7e3f2517a3d2356ee2';
 
 /// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
 

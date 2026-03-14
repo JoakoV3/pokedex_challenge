@@ -1,6 +1,6 @@
 import 'package:go_router/go_router.dart';
 import 'package:pokedex_app/domain/models/pokemon.dart';
-import 'package:pokedex_app/ui/home/home_page.dart';
+import 'package:pokedex_app/ui/home/main_shell_page.dart';
 import 'package:pokedex_app/ui/onboarding/onboarding_page.dart';
 import 'package:pokedex_app/ui/pokemon_detail/pokemon_detail_page.dart';
 
@@ -19,7 +19,7 @@ class AppRoutes {
     GoRoute(
       path: home,
       name: 'home',
-      builder: (context, _) => const HomePage(),
+      builder: (context, _) => const MainShellPage(),
     ),
     GoRoute(
       path: onboarding,
@@ -34,7 +34,7 @@ class AppRoutes {
         if (extra is Pokemon) {
           return PokemonDetailPage(pokemon: extra);
         }
-        return const HomePage();
+        return const MainShellPage();
       },
     ),
   ];

@@ -17,6 +17,25 @@ abstract class Pokemon with _$Pokemon {
 
   factory Pokemon.fromJson(Map<String, dynamic> json) =>
       _$PokemonFromJson(json);
+
+  /// Factory for deserializing from local storage (uses direct list format).
+  factory Pokemon.fromStorageMap(Map<String, dynamic> json) {
+    final abilities = json['abilities'];
+    final types = json['types'];
+    return Pokemon(
+      id: (json['id'] as num).toInt(),
+      name: json['name'] as String,
+      abilities: abilities != null
+          ? (abilities as List<dynamic>).map((e) => e as String).toList()
+          : const [],
+      types: types != null
+          ? (types as List<dynamic>).map((e) => e as String).toList()
+          : const [],
+      height: (json['height'] as num?)?.toInt(),
+      weight: (json['weight'] as num?)?.toInt(),
+      baseExperience: (json['base_experience'] as num?)?.toInt(),
+    );
+  }
 }
 
 List<String> _extractTypes(dynamic types) {
