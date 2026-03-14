@@ -18,6 +18,22 @@
   "@homeSearchPlaceholder": {},
   "homeFilterButton": "Filters",
   "@homeFilterButton": {},
+  "homeClearFilter": "Clear filter",
+  "@homeClearFilter": {},
+  "homeFilterTitle": "Filter by your preferences",
+  "@homeFilterTitle": {},
+  "homeFilterTypeSection": "Type",
+  "@homeFilterTypeSection": {},
+  "homeFilterApply": "Apply",
+  "@homeFilterApply": {},
+  "homeFilterCancel": "Cancel",
+  "@homeFilterCancel": {},
+  "homeResultsFound": "{count} results found",
+  "@homeResultsFound": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
   "typeGrass": "Grass",
   "typeFire": "Fire",
   "typeWater": "Water",

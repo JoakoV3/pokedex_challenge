@@ -16,29 +16,16 @@ class PokemonLoadingWidget extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Container(
+          SizedBox(
             width: size,
             height: size,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(16),
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.1),
-                  blurRadius: 20,
-                  spreadRadius: 5,
-                ),
-              ],
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(16),
-              child: Image.asset(
-                'assets/gifs/pikachu.gif',
-                fit: BoxFit.contain,
-                errorBuilder: (context, error, stackTrace) {
-                  // Fallback to CircularProgressIndicator if GIF fails to load
-                  return const Center(child: CircularProgressIndicator());
-                },
-              ),
+            child: Image.asset(
+              'assets/gifs/pikachu.gif',
+              fit: BoxFit.contain,
+              errorBuilder: (context, error, stackTrace) {
+                // Fallback to CircularProgressIndicator if GIF fails to load
+                return const Center(child: CircularProgressIndicator());
+              },
             ),
           ),
           if (message != null) ...[

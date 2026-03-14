@@ -152,6 +152,42 @@ abstract class AppLocalizations {
   /// **'Filters'**
   String get homeFilterButton;
 
+  /// No description provided for @homeClearFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filter'**
+  String get homeClearFilter;
+
+  /// No description provided for @homeFilterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by your preferences'**
+  String get homeFilterTitle;
+
+  /// No description provided for @homeFilterTypeSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get homeFilterTypeSection;
+
+  /// No description provided for @homeFilterApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get homeFilterApply;
+
+  /// No description provided for @homeFilterCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get homeFilterCancel;
+
+  /// No description provided for @homeResultsFound.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} results found'**
+  String homeResultsFound(int count);
+
   /// No description provided for @typeGrass.
   ///
   /// In en, this message translates to:

@@ -8,53 +8,56 @@ part of 'pokemon_list_provider.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
+/// Query de búsqueda por nombre.
 
-@ProviderFor(PokemonListPaginator)
-final pokemonListPaginatorProvider = PokemonListPaginatorProvider._();
+@ProviderFor(SearchQuery)
+final searchQueryProvider = SearchQueryProvider._();
 
-final class PokemonListPaginatorProvider
-    extends $NotifierProvider<PokemonListPaginator, int> {
-  PokemonListPaginatorProvider._()
+/// Query de búsqueda por nombre.
+final class SearchQueryProvider extends $NotifierProvider<SearchQuery, String> {
+  /// Query de búsqueda por nombre.
+  SearchQueryProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
-        name: r'pokemonListPaginatorProvider',
+        name: r'searchQueryProvider',
         isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
 
   @override
-  String debugGetCreateSourceHash() => _$pokemonListPaginatorHash();
+  String debugGetCreateSourceHash() => _$searchQueryHash();
 
   @$internal
   @override
-  PokemonListPaginator create() => PokemonListPaginator();
+  SearchQuery create() => SearchQuery();
 
   /// {@macro riverpod.override_with_value}
-  Override overrideWithValue(int value) {
+  Override overrideWithValue(String value) {
     return $ProviderOverride(
       origin: this,
-      providerOverride: $SyncValueProvider<int>(value),
+      providerOverride: $SyncValueProvider<String>(value),
     );
   }
 }
 
-String _$pokemonListPaginatorHash() =>
-    r'16f678dc6cc47067dffaf258b88931d740122bf2';
+String _$searchQueryHash() => r'6d206610b9f34239a1e99e238a6f7acd6d274890';
 
-abstract class _$PokemonListPaginator extends $Notifier<int> {
-  int build();
+/// Query de búsqueda por nombre.
+
+abstract class _$SearchQuery extends $Notifier<String> {
+  String build();
   @$mustCallSuper
   @override
   void runBuild() {
-    final ref = this.ref as $Ref<int, int>;
+    final ref = this.ref as $Ref<String, String>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<int, int>,
-              int,
+              AnyNotifier<String, String>,
+              String,
               Object?,
               Object?
             >;
@@ -62,18 +65,68 @@ abstract class _$PokemonListPaginator extends $Notifier<int> {
   }
 }
 
-@ProviderFor(pokemonList)
-final pokemonListProvider = PokemonListProvider._();
+@ProviderFor(SelectedTypes)
+final selectedTypesProvider = SelectedTypesProvider._();
 
-final class PokemonListProvider
-    extends
-        $FunctionalProvider<
-          AsyncValue<List<Pokemon>>,
-          List<Pokemon>,
-          FutureOr<List<Pokemon>>
-        >
-    with $FutureModifier<List<Pokemon>>, $FutureProvider<List<Pokemon>> {
-  PokemonListProvider._()
+final class SelectedTypesProvider
+    extends $NotifierProvider<SelectedTypes, List<String>> {
+  SelectedTypesProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'selectedTypesProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$selectedTypesHash();
+
+  @$internal
+  @override
+  SelectedTypes create() => SelectedTypes();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(List<String> value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<List<String>>(value),
+    );
+  }
+}
+
+String _$selectedTypesHash() => r'5b73587be4a1ce000d2e781f05bac9b924f7aa6a';
+
+abstract class _$SelectedTypes extends $Notifier<List<String>> {
+  List<String> build();
+  @$mustCallSuper
+  @override
+  void runBuild() {
+    final ref = this.ref as $Ref<List<String>, List<String>>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<List<String>, List<String>>,
+              List<String>,
+              Object?,
+              Object?
+            >;
+    element.handleCreate(ref, build);
+  }
+}
+
+/// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
+
+@ProviderFor(PokemonListNotifier)
+final pokemonListProvider = PokemonListNotifierProvider._();
+
+/// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
+final class PokemonListNotifierProvider
+    extends $AsyncNotifierProvider<PokemonListNotifier, List<Pokemon>> {
+  /// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
+  PokemonListNotifierProvider._()
     : super(
         from: null,
         argument: null,
@@ -85,18 +138,32 @@ final class PokemonListProvider
       );
 
   @override
-  String debugGetCreateSourceHash() => _$pokemonListHash();
+  String debugGetCreateSourceHash() => _$pokemonListNotifierHash();
 
   @$internal
   @override
-  $FutureProviderElement<List<Pokemon>> $createElement(
-    $ProviderPointer pointer,
-  ) => $FutureProviderElement(pointer);
-
-  @override
-  FutureOr<List<Pokemon>> create(Ref ref) {
-    return pokemonList(ref);
-  }
+  PokemonListNotifier create() => PokemonListNotifier();
 }
 
-String _$pokemonListHash() => r'92f3e22e869bb37da8624d03c3047eb37fa29e3d';
+String _$pokemonListNotifierHash() =>
+    r'6c5fd43b1186d84ec01df155620c5bb36e539437';
+
+/// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
+
+abstract class _$PokemonListNotifier extends $AsyncNotifier<List<Pokemon>> {
+  FutureOr<List<Pokemon>> build();
+  @$mustCallSuper
+  @override
+  void runBuild() {
+    final ref = this.ref as $Ref<AsyncValue<List<Pokemon>>, List<Pokemon>>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<AsyncValue<List<Pokemon>>, List<Pokemon>>,
+              AsyncValue<List<Pokemon>>,
+              Object?,
+              Object?
+            >;
+    element.handleCreate(ref, build);
+  }
+}

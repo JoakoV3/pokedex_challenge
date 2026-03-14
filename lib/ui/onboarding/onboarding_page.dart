@@ -92,11 +92,14 @@ class _OnboardingPageState extends State<OnboardingPage> {
                 ),
               ),
             ),
-            AppButton(
-              text: _currentPage < 1
-                  ? l10n.onboardingContinue
-                  : l10n.onboardingAccept,
-              onPressed: _onContinue,
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: AppButton(
+                text: _currentPage < 1
+                    ? l10n.onboardingContinue
+                    : l10n.onboardingAccept,
+                onPressed: _onContinue,
+              ),
             ),
           ],
         ),

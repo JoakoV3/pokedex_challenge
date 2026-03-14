@@ -32,10 +32,30 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboardingAccept => 'Empecemos';
 
   @override
-  String get homeSearchPlaceholder => 'Procurar Pókemon...';
+  String get homeSearchPlaceholder => 'Buscar Pókemon...';
 
   @override
   String get homeFilterButton => 'Filtros';
+
+  @override
+  String get homeClearFilter => 'Borrar filtro';
+
+  @override
+  String get homeFilterTitle => 'Filtra por tus preferencias';
+
+  @override
+  String get homeFilterTypeSection => 'Tipo';
+
+  @override
+  String get homeFilterApply => 'Aplicar';
+
+  @override
+  String get homeFilterCancel => 'Cancelar';
+
+  @override
+  String homeResultsFound(int count) {
+    return 'Se han encontrado $count resultados';
+  }
 
   @override
   String get typeGrass => 'Planta';

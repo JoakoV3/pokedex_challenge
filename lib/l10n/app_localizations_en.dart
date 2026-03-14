@@ -38,6 +38,26 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeFilterButton => 'Filters';
 
   @override
+  String get homeClearFilter => 'Clear filter';
+
+  @override
+  String get homeFilterTitle => 'Filter by your preferences';
+
+  @override
+  String get homeFilterTypeSection => 'Type';
+
+  @override
+  String get homeFilterApply => 'Apply';
+
+  @override
+  String get homeFilterCancel => 'Cancel';
+
+  @override
+  String homeResultsFound(int count) {
+    return '$count results found';
+  }
+
+  @override
   String get typeGrass => 'Grass';
 
   @override
