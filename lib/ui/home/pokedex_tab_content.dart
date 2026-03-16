@@ -1,10 +1,11 @@
 import 'dart:async';
+import 'dart:developer';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:pokedex_app/l10n/app_localizations.dart';
-import 'package:pokedex_app/provider/favorites_provider.dart';
+import 'package:pokedex_app/ui/favorites/providers/favorites_provider.dart';
 import 'package:pokedex_app/router/routes.dart';
 import 'package:pokedex_app/ui/home/providers/pokemon_list_provider.dart';
 import 'package:pokedex_app/ui/home/widgets/pokemon_card.dart';
@@ -59,9 +60,9 @@ class _PokedexTabContentState extends ConsumerState<PokedexTabContent> {
     final selectedTypes = ref.watch(selectedTypesProvider);
     final hasActiveFilters =
         searchQuery.trim().isNotEmpty || selectedTypes.isNotEmpty;
-    final l10n = AppLocalizations.of(context);
     final favoriteIds =
         favoritesAsync.value?.map((p) => p.id).toSet() ?? <int>{};
+    final l10n = AppLocalizations.of(context);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -113,6 +114,12 @@ class _PokedexTabContentState extends ConsumerState<PokedexTabContent> {
               itemBuilder: (context, index) {
                 final pokemon = pokemonList[index];
                 final isFavorite = favoriteIds.contains(pokemon.id);
+
+                if (index == pokemonList.length - 1) {
+                  return const Center(
+                    child: PokemonLoadingWidget(),
+                  );
+                }
                 return PokemonCard(
                   pokemon: pokemon,
                   isFavorite: isFavorite,

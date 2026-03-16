@@ -146,7 +146,7 @@ final class PokemonListNotifierProvider
 }
 
 String _$pokemonListNotifierHash() =>
-    r'3e90226219fba73251142a7e3f2517a3d2356ee2';
+    r'223eb22be31cd4290b3c5d0e88388a05537ef4a6';
 
 /// Al cambiar filtros, el build() se re-ejecuta y reinicia el offset.
 

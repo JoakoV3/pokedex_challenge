@@ -61,7 +61,8 @@
     }
   },
   "favoritesTitle": "Favoritos",
-  "favoritesEmptyTitle": "Aún no tienes favoritos",
-  "favoritesEmptySubtitle": "Agrega Pokémon desde la lista",
-  "comingSoonTitle": "Pronto estará disponible"
+  "favoritesEmptyTitle": "No has marcado ningún Pokémon como favorito",
+  "favoritesEmptySubtitle": "Haz clic en el ícono de corazón de tus Pokémon favoritos y aparecerán aquí.",
+  "comingSoonTitle": "¡Muy pronto disponible!",
+  "comingSoonSubtitle": "Estamos trabajando para traerte esta sección. Vuelve más adelante para descubrir todas las novedades."
 }

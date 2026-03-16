@@ -5,7 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:pokedex_app/core/theme/app_colors.dart';
 import 'package:pokedex_app/l10n/app_localizations.dart';
-import 'package:pokedex_app/provider/favorites_provider.dart';
+import 'package:pokedex_app/ui/favorites/providers/favorites_provider.dart';
 import 'package:pokedex_app/provider/main_tab_provider.dart';
 import 'package:pokedex_app/router/routes.dart';
 import 'package:pokedex_app/ui/favorites/widgets/favorites_empty_state.dart';

@@ -22,9 +22,9 @@ class MainShellPage extends ConsumerWidget {
           index: selectedIndex,
           children: const [
             PokedexTabContent(),
-            ComingSoonPage(section: 'regions'),
+            ComingSoonPage(),
             FavoritesPage(),
-            ComingSoonPage(section: 'profile'),
+            ComingSoonPage(),
           ],
         ),
       ),

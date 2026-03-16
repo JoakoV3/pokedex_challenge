@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pokedex_app/core/theme/app_colors.dart';
 
 /// Botón circular de favorito con borde gris y corazón.
 class PokemonCardFavoriteButton extends StatelessWidget {
@@ -22,13 +23,13 @@ class PokemonCardFavoriteButton extends StatelessWidget {
           width: 40,
           height: 40,
           decoration: BoxDecoration(
-            color: Colors.white,
+            color: AppColors.greyBg,
             shape: BoxShape.circle,
-            border: Border.all(color: Colors.grey.shade300),
+            border: Border.all(color: Colors.white, width: 3),
           ),
           child: Icon(
             isFavorite ? Icons.favorite : Icons.favorite_border,
-            color: isFavorite ? Colors.red : Colors.grey.shade500,
+            color: isFavorite ? Colors.red : Colors.white,
             size: 20,
           ),
         ),

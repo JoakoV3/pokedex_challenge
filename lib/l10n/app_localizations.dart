@@ -377,20 +377,26 @@ abstract class AppLocalizations {
   /// No description provided for @favoritesEmptyTitle.
   ///
   /// In en, this message translates to:
-  /// **'No favorites yet'**
+  /// **'No Pokémon marked as favorite'**
   String get favoritesEmptyTitle;
 
   /// No description provided for @favoritesEmptySubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Add Pokémon from the list'**
+  /// **'Click on the heart icon of your favorite Pokémon and they will appear here.'**
   String get favoritesEmptySubtitle;
 
   /// No description provided for @comingSoonTitle.
   ///
   /// In en, this message translates to:
-  /// **'Coming soon'**
+  /// **'Very soon available!'**
   String get comingSoonTitle;
+
+  /// No description provided for @comingSoonSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'We are working to bring you this section. Come back later to discover all the news.'**
+  String get comingSoonSubtitle;
 }
 
 class _AppLocalizationsDelegate

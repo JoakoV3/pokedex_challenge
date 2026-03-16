@@ -14,6 +14,7 @@ class AppColors {
 
   static const Color textPrimary = Color(0xFF121212);
   static const Color textColor = Color(0xFF424242);
+  static const Color greyBg = Color(0x75757599);
 
   // Gradientes
   static LinearGradient redGradient = const LinearGradient(

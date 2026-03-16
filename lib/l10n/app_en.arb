@@ -31,7 +31,9 @@
   "homeResultsFound": "{count} results found",
   "@homeResultsFound": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "typeGrass": "Grass",
@@ -90,10 +92,12 @@
   },
   "favoritesTitle": "Favorites",
   "@favoritesTitle": {},
-  "favoritesEmptyTitle": "No favorites yet",
+  "favoritesEmptyTitle": "No Pokémon marked as favorite",
   "@favoritesEmptyTitle": {},
-  "favoritesEmptySubtitle": "Add Pokémon from the list",
+  "favoritesEmptySubtitle": "Click on the heart icon of your favorite Pokémon and they will appear here.",
   "@favoritesEmptySubtitle": {},
-  "comingSoonTitle": "Coming soon",
-  "@comingSoonTitle": {}
+  "comingSoonTitle": "Very soon available!",
+  "@comingSoonTitle": {},
+  "comingSoonSubtitle": "We are working to bring you this section. Come back later to discover all the news.",
+  "@comingSoonSubtitle": {}
 }

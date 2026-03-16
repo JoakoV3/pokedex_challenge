@@ -157,11 +157,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get favoritesTitle => 'Favorites';
 
   @override
-  String get favoritesEmptyTitle => 'No favorites yet';
+  String get favoritesEmptyTitle => 'No Pokémon marked as favorite';
 
   @override
-  String get favoritesEmptySubtitle => 'Add Pokémon from the list';
+  String get favoritesEmptySubtitle =>
+      'Click on the heart icon of your favorite Pokémon and they will appear here.';
 
   @override
-  String get comingSoonTitle => 'Coming soon';
+  String get comingSoonTitle => 'Very soon available!';
+
+  @override
+  String get comingSoonSubtitle =>
+      'We are working to bring you this section. Come back later to discover all the news.';
 }

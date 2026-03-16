@@ -44,6 +44,7 @@ class PokemonListNotifier extends _$PokemonListNotifier {
 
   @override
   Future<List<Pokemon>> build() async {
+    ref.keepAlive();
     _offset = 0;
     isLoadingMore = false;
     final repository = ref.watch(pokemonRepositoryProvider);
@@ -59,6 +60,8 @@ class PokemonListNotifier extends _$PokemonListNotifier {
     if (isLoadingMore) return;
     final current = state.value;
     if (current == null || state.isLoading) return;
+
+    await Future.delayed(const Duration(seconds: 2));
 
     isLoadingMore = true;
     try {

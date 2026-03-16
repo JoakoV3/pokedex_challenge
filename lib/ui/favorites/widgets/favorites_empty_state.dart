@@ -16,10 +16,10 @@ class FavoritesEmptyState extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              Icons.favorite_border_rounded,
-              size: 80,
-              color: Colors.grey.shade400,
+            Image.asset(
+              'assets/magikarp.png',
+              width: 185,
+              height: 185,
             ),
             const SizedBox(height: 24),
             Text(

@@ -28,7 +28,7 @@ final class SharedPreferencesProvider
         argument: null,
         retry: null,
         name: r'sharedPreferencesProvider',
-        isAutoDispose: false,
+        isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -48,7 +48,7 @@ final class SharedPreferencesProvider
   }
 }
 
-String _$sharedPreferencesHash() => r'50d46e3f8d9f32715d0f3efabdce724e4b2593b4';
+String _$sharedPreferencesHash() => r'588cd5f7506c8f7af68bb7498ef11f3a15638ab5';
 
 @ProviderFor(favoritesLocalDatasource)
 final favoritesLocalDatasourceProvider = FavoritesLocalDatasourceProvider._();
@@ -69,7 +69,7 @@ final class FavoritesLocalDatasourceProvider
         argument: null,
         retry: null,
         name: r'favoritesLocalDatasourceProvider',
-        isAutoDispose: false,
+        isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -90,7 +90,7 @@ final class FavoritesLocalDatasourceProvider
 }
 
 String _$favoritesLocalDatasourceHash() =>
-    r'8bc41a13a5e99fb1c30020cd7e59a49077797756';
+    r'eb214f474551c6ecc9f8b37aa4bdad7102b8f0d8';
 
 @ProviderFor(Favorites)
 final favoritesProvider = FavoritesProvider._();
@@ -116,7 +116,7 @@ final class FavoritesProvider
   Favorites create() => Favorites();
 }
 
-String _$favoritesHash() => r'fa178e5b9bcc95ab432c7d0bf411dc18b71b7f4e';
+String _$favoritesHash() => r'55bb8e620ca3783355d054dd111d32df3b0e1e75';
 
 abstract class _$Favorites extends $AsyncNotifier<List<Pokemon>> {
   FutureOr<List<Pokemon>> build();

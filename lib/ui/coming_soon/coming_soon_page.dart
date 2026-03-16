@@ -1,15 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:pokedex_app/l10n/app_localizations.dart';
 
-/// Placeholder page for sections that are not yet implemented.
 class ComingSoonPage extends StatelessWidget {
-  const ComingSoonPage({
-    super.key,
-    this.section,
-  });
-
-  /// Optional section identifier for future customization.
-  final String? section;
+  const ComingSoonPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -22,9 +15,8 @@ class ComingSoonPage extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Image.asset(
-              'assets/onboarding/slide_1.png',
-              height: 160,
-              fit: BoxFit.contain,
+              'assets/empty.png',
+              height: 180,
             ),
             const SizedBox(height: 32),
             Text(
@@ -34,6 +26,14 @@ class ComingSoonPage extends StatelessWidget {
                 fontSize: 20,
                 fontWeight: FontWeight.w600,
                 color: Colors.grey.shade800,
+              ),
+            ),
+            Text(
+              l10n.comingSoonSubtitle,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: 15,
+                color: Colors.grey.shade600,
               ),
             ),
           ],
